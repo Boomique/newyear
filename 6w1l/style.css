@@ -1,0 +1,55 @@
+.btn{
+    padding: 7px 14px;
+    font-size: 20px;
+    font-weight: 700;
+    background-color: skyblue;
+    color: #fff;
+    border-radius: 50px;
+    /* transition-duration: 0.2s;
+    transition-property: background-color, color;
+    transition-timing-function: ease-in; */
+    transition: all .2s linear
+}
+
+.btn:hover{
+    background-color: red;
+    color: #000;
+    transition: scale(1.1);
+}
+
+@keyframes circle{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.anime{
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+
+    animation-duration: .1s;
+    animation-name: circle;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+.transform{
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transform: translate(500px, 100px);
+    transform: scale(2);
+    transform: skew(20deg);
+}

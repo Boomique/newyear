@@ -1,0 +1,330 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+}
+
+.navbar {
+    position: fixed;        
+    top: 0;                
+    left: 0;
+    width: 100%;            
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;       
+    z-index: 1000;          
+    background: rgba(231, 76, 60, 0.95);
+    backdrop-filter: blur(5px);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    background-image: url(./img/pngtree-stylish-christmas-day-show-board-background-treesanta-clauselkgiftchristmas-giftschristmas-image_85963.jpg); 
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.title {
+    font-size: 60px;
+    font-family: 'Cursive', sans-serif; 
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 18px;
+}
+
+.content a {
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.illustrations {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    margin-top: 50px;
+    z-index: 2;
+}
+
+.santa {
+    width: 150px;
+    margin-right: -20px; 
+}
+.tree { 
+    width: 250px; 
+}
+.gifts { 
+    width: 120px; 
+    margin-left: 10px; 
+}
+
+
+.new-arrivals {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section-header h2 {
+    font-size: 32px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.snowflake { 
+    color: #f1c40f; 
+    font-size: 24px; 
+}
+
+
+.tabs {
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    color: #333;
+    padding: 10px 20px;
+}
+
+.tab-btn.active {
+    background-color: #ff3333;
+    color: white;
+    border-radius: 25px;
+    box-shadow: 0 4px 10px rgba(255, 51, 51, 0.3);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+
+.product-card {
+    border: 1px dashed #ddd; 
+    padding: 15px;
+    transition: 0.3s;
+}
+
+.product-image {
+    position: relative;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.product-image img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.product-info h3 {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-weight: bold;
+    color: #000;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-weight: normal;
+    font-size: 0.9em;
+}
+
+.badge.soldout {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: #cc0000;
+    color: white;
+    padding: 5px 12px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.newsletter {
+    background-color: #fff;
+    padding: 80px 0;
+    border-top: 1px solid #eee;
+}
+
+.newsletter-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.subscribe-box {
+    flex: 1;
+    min-width: 300px;
+}
+
+.icon-mail {
+    font-size: 30px;
+    color: #f1c40f;
+    margin-bottom: 15px;
+}
+
+.subscribe-box h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    color: #333;
+}
+
+.subscribe-form {
+    display: flex;
+    max-width: 450px;
+}
+
+.subscribe-form input {
+    flex: 1;
+    padding: 12px 20px;
+    border: 2px solid #f1c40f;
+    border-right: none;
+    border-radius: 25px 0 0 25px;
+    outline: none;
+}
+
+.subscribe-form button {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 0 25px 25px 0;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.subscribe-form button:hover {
+    background-color: #c0392b;
+}
+
+.newsletter-decor {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    position: relative;
+    min-width: 400px;
+}
+
+.promo-card {
+    background: url('red-bg-pattern.jpg') #cc0000; 
+    width: 220px;
+    height: 300px;
+    border: 5px solid #f1c40f;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    z-index: 2;
+    margin: 0 20px;
+}
+
+.promo-content h4 { 
+    font-family: 'Great Vibes', cursive; 
+    font-size: 24px; 
+}
+.discount { 
+    font-size: 28px; 
+    font-weight: bold; 
+    margin: 10px 0; 
+    color: #f1c40f; 
+}
+.sub-text { 
+    font-size: 12px; 
+}
+
+.decor-tree { 
+    width: 200px; 
+    margin-bottom: -10px; 
+}
+.decor-santa { 
+    width: 250px; 
+    margin-bottom: -10px; 
+    margin-left: -40px; 
+    z-index: 3; 
+}
+
+
+
+.main-footer { 
+    background-color: red; 
+    color: white; 
+    padding: 60px 5% 20px; 
+}
+.footer-grid { 
+    display: grid; 
+    grid-template-columns: 2fr 1fr 1fr 1.5fr; 
+    gap: 40px; 
+    border-bottom: 1px solid rgba(255,255,255,0.2); 
+    padding-bottom: 40px;
+}
+
+.footer-links ul { 
+    list-style: none; 
+    padding: 0; 
+}
+.footer-links li { 
+    margin-bottom: 10px; 
+    font-size: 14px; 
+    opacity: 0.8; 
+}
+
+.footer-bottom { 
+    display: flex; 
+    justify-content: space-between; 
+    padding-top: 20px; 
+    font-size: 13px; 
+}

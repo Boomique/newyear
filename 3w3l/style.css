@@ -1,0 +1,11 @@
+/* .box_model{
+    padding: 20px;
+    border: 2px solid;
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    margin-top: 20px;
+} */
+table, td, th, tr {
+    border: 2px solid teal;
+}

@@ -1,0 +1,62 @@
+header{
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: aqua;
+  color: black;
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  z-index: 1000; 
+}
+
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: coral;
+}
+
+.content {
+  margin-top: 100px;
+  padding: 20px;
+}
+.banner-wrapper {
+  position: relative;
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  margin: 20px auto;
+  width: 80%;
+  text-align: center;
+}
+
+.banner-text {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  background: orange;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+.contact-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: orange;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.contact-btn:hover{
+  background: #e85d04;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
